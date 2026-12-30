@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://florichi728-dot.github.io/dream-web/sitemap.xml
